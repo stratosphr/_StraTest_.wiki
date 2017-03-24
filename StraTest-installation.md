@@ -1,0 +1,1 @@
+# StraTest installation
