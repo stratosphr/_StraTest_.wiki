@@ -1,5 +1,7 @@
 # Installation steps
 
+You can choose to download the source code or to directly use the runnable jar with a terminal.
+
 ## Compiling the source code on Linux
 
 1. _Install git_
