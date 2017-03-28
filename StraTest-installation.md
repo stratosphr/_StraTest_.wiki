@@ -1,1 +1,1 @@
-# StraTest installation
+# Installation steps
