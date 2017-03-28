@@ -5,3 +5,4 @@ StraTest can also be used as a JAVA binding for the Z3 SMT solver and as a code 
 
 ***
 
+Click [here](https://github.com/stratosphr/_StraTest_/wiki/StraTest-installation) to install StraTest on Linux.
