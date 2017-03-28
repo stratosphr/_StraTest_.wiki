@@ -6,6 +6,7 @@ You can choose to download the source code or to directly use the runnable jar w
 
 1. _Install git_
 2. _Install ant_
+3. _Install JDK 1.8_
 3. Clone the StraTest git repository by issuing the following command in a terminal:
 
 `git clone https://github.com/stratosphr/_StraTest_.git`
