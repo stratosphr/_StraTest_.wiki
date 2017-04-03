@@ -27,6 +27,10 @@ java -jar StraTest.jar resources/eventb/threeBatteries/threeBatteries.ebm resour
 cd _StraTest_
 ant -buildfile stratest.xml -propertyfile stratest.properties
 ```
+6. Run the StraTest JAR file by issuing the following command in the terminal:
+```
+cd 
+```
 ***
 
 ## 2. Windows Systems
