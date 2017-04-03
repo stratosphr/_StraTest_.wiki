@@ -17,6 +17,7 @@ java -jar StraTest.jar resources/eventb/threeBatteries/threeBatteries.ebm resour
 1. Download and install GIT by following the steps described [here](https://git-scm.com/book/fr/v1/D%C3%A9marrage-rapide-Installation-de-Git).
 2. Download and install ANT by following the steps described [here](http://ant.apache.org/manual/install.html#getBinary).
 3. Clone the GIT repository for StraTest by issuing the following command in a terminal:
+
 `git clone https://github.com/stratosphr/_StraTest_.git`
 ***
 
