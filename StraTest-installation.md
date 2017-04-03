@@ -1,42 +1,32 @@
-# Installation steps
+# **StraTest Installation Procedure**
 
-You can choose to download the source code or to directly use the runnable jar with a terminal.
+***
 
-## Compiling the source code on Linux
-
-1. _Install git_
-2. _Install ant_
-3. _Install JDK 1.8_
-3. Clone the StraTest git repository by issuing the following command in a terminal:
-
-`git clone https://github.com/stratosphr/_StraTest_.git`
-
-4. Enter the StraTest root directory by issuing the following command in a terminal:
-
-`cd _StraTest_`
-
-5. All JAVA source files can be found in the `src` folder
-6. The source code can be compiled by issuing the following command in a terminal:
-
-`ant -propertyfile stratest.properties -buildfile stratest.xml`
-
-7. The previous command created a StraTest.jar file .
-
-## Running the binary version on Linux
-
-1. _Install JDK 1.8_.
-2.  Download the StraTest jar file by clicking this [link](https://github.com/stratosphr/_StraTest_/raw/master/StraTest.jar).
-3. Download EBM examples by clicking this [link](https://github.com/stratosphr/_StraTest_/raw/master/examples.zip).
-4. Extract the downloaded examples by issuing the following command in a terminal:
-
-`unzip examples.zip`
-
-5. After the extraction, the examples can be found in `resources/eventb`.
-
-6. Run the StraTest jar file by issuing the following command in a terminal:
-
+## 1. Linux Systems
+### Using Executable JAR File
+1. Download and install JAVA SE Development Kit 1.8 from [here](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
+2. Download the StraTest zip file from [here](https://github.com/stratosphr/_StraTest_/raw/master/stratest.zip) and extract it by issuing the following command in a terminal:
+`unzip stratest.zip`
+3. The extraction created a StraTest_jar folder containing the `lib` and `resources` folders as well as the executable JAR `StraTest.jar`.
+4. StraTest requires two arguments to work: the path to the event-B model and the path to the abstraction predicates file. Examples of `.ebm` files (for the event-B model) and `.ap` files can be found in the `resources` folder.
+5. To run StraTest, issue the following command in a terminal:
 ```
 java -jar StraTest.jar resources/eventb/threeBatteries/threeBatteries.ebm resources/eventb/threeBatteries/threeBatteries_default.ap
 ```
+### Using Source Files
+_Coming soon._
+***
 
-7. The computed graphs, tests, and statistics are all generated in the `resources/eventb/threeBatteries/outputs` folder.
+## 2. Windows Systems
+### Using Executable JAR File
+1. Download and install JAVA SE Development Kit 1.8 from [here](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
+2. Download the StraTest zip file from [here](https://github.com/stratosphr/_StraTest_/raw/master/stratest.zip) and extract it.
+3. The extraction created a StraTest_jar folder containing the `lib` and `resources` folders as well as the executable JAR `StraTest.jar`.
+4. StraTest requires two arguments to work: the path to the event-B model and the path to the abstraction predicates file. Examples of `.ebm` files (for the event-B model) and `.ap` files can be found in the `resources` folder.
+5. To run StraTest, issue the following command in a terminal (using `cmd`):
+```
+java -jar StraTest.jar resources/eventb/threeBatteries/threeBatteries.ebm resources/eventb/threeBatteries/threeBatteries_default.ap
+```
+### Using Source Files
+
+_Coming soon._
