@@ -27,10 +27,12 @@ java -jar StraTest.jar resources/eventb/threeBatteries/threeBatteries.ebm resour
 cd _StraTest_
 ant -buildfile stratest.xml -propertyfile stratest.properties
 ```
-6. Run the StraTest JAR file by issuing the following command in the terminal:
+6. StraTest requires two arguments to work: the path to the event-B model and the path to the abstraction predicates file. Examples of `.ebm` files (for the event-B model) and `.ap` files can be found in the `resources` folder.
+7. Run the StraTest JAR file by issuing the following command in the terminal:
 ```
-cd 
+java -jar StraTest.jar resources/eventb/threeBatteries/threeBatteries.ebm resources/eventb/threeBatteries/threeBatteries_default.ap
 ```
+
 ***
 
 ## 2. Windows Systems
